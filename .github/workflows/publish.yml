@@ -17,7 +17,7 @@ on:
   # 발행 시각은 외부 시계(cron-job.org)가 맞춘다(2026-11-20): 스레드는 15분마다, 인스타그램은 KST 12:12·19:12 에 이 워크플로를 실행한다.
   # GitHub 예약 실행은 이 계정에서 거의 돌지 않아 토큰 갱신에만 남겼다. 멈추려면 원고 저장소 맨 위에 PAUSE 파일을 둔다.
   schedule:
-    - cron: "40 18 1,15 * *"                  # 스레드 토큰 갱신 (KST 매달 2일·16일 03:40)
+    - cron: "41 18 1,15 * *"                  # 스레드 토큰 갱신 (KST 매달 2일·16일 03:41)
 
 permissions:
   contents: write
@@ -56,7 +56,7 @@ jobs:
             D=false
             case "$CRON" in
               "12 3,10 * * *") T=instagram ;;
-              "40 18 1,15 * *") T=refresh ;;
+              "41 18 1,15 * *") T=refresh ;;
               *) T=threads ;;
             esac
           fi
