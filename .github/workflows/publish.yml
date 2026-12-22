@@ -39,7 +39,7 @@ jobs:
       - name: 원고·코드 저장소 받기
         uses: actions/checkout@v4
         with:
-          repository: tksdldmdrk/edu-gonggan-sns
+          repository: sponteart/edu-gonggan-sns
           token: ${{ secrets.SNS_REPO_TOKEN }}
           path: sns
 
